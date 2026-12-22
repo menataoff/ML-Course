@@ -1,1 +1,6 @@
 .venv/
+source/
+latex/
+ignore.txt
+.vscode/
+mytex
